@@ -1,10 +1,15 @@
+## Team Members
+
+- Smit Vaghani (@Smitt1803)
+- Vidhi Gadge (@vidhigadge)
+
 # 📝 Video Text Extractor
 
 A Streamlit-based application that allows users to upload a video file, extract frames at fixed time intervals, perform Optical Character Recognition (OCR) on those frames using Tesseract, and display or download the extracted text.
 
 ---
 
-##  Features
+## Features
 
 - Upload `.mp4`, `.avi`, `.mov`, or `.mkv` video files.
 - Extracts frames every X seconds (customizable via UI slider).
@@ -16,8 +21,7 @@ A Streamlit-based application that allows users to upload a video file, extract 
 
 ---
 
-
-##  Project Structure
+## Project Structure
 
 All logic is currently implemented in a **single Streamlit script**:
 
@@ -30,11 +34,11 @@ All logic is currently implemented in a **single Streamlit script**:
 
 ---
 
-##  Dependencies
+## Dependencies
 
 Install the required libraries before running the app:
 
-- with poetry  
+- with poetry
 
 ```bash
 poetry install
@@ -55,19 +59,19 @@ pip install streamlit opencv-python pytesseract pandas numpy pillow
 ## ⚙ Additional Requirements
 
 - Tesseract OCR must be installed on your system.
-
-    - Windows users: You may need to set the path explicitly:
+  - Windows users: You may need to set the path explicitly:
 
 ```bash
 pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 ```
+
 - Linux/macOS: Make sure tesseract is accessible in PATH.
 
 ---
 
 ## How to Run
 
-- with poetry 
+- with poetry
 
 ```bash
 cd app
@@ -78,13 +82,14 @@ poetry run streamlit run app.py
 
 ```
 
- - with venv
- ```bash
- cd app 
+- with venv
 
- python main.py
+```bash
+cd app
 
- streamlit run app.py
+python main.py
+
+streamlit run app.py
 ```
 
 - Then open the link provided in the terminal in your browser (usually http://localhost:8501).
@@ -92,6 +97,7 @@ poetry run streamlit run app.py
 ---
 
 ## ⚙ Usage
+
 1. Upload a video file via the file uploader.
 
 2. Set how frequently frames should be extracted (in seconds).
@@ -117,11 +123,7 @@ poetry run streamlit run app.py
 ![App Screenshot][def5]
 
 [def]: ./captures/ocr1.png
-
 [def2]: ./captures/ocr2.png
-
 [def3]: ./captures/ocr3.png
-
 [def4]: ./captures/ocr4.png
-
 [def5]: ./captures/ocr5.png
